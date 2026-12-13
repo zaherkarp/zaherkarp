@@ -63,11 +63,11 @@ I started as a news writer and book editor, moved into healthcare research at UW
 Long-form essays on healthcare data engineering, Stars methodology, and measurement. A few recent ones:
 
 <!-- writing:start -->
+- [My tags know the topic. They cannot see the argument.](https://www.zaherkarp.com/blog/tags-know-the-topic-not-the-argument/)
 - [Three Datomic patterns for Medicare Stars data](https://www.zaherkarp.com/blog/datomic-patterns-medicare-stars/)
 - [The watermark only moves after the save](https://www.zaherkarp.com/blog/watermark-only-moves-after-the-save/)
 - [Operational measures were the ballast in Star Ratings. CMS just removed them.](https://www.zaherkarp.com/blog/stars-final-rule-operational-ballast/)
 - [Running Stars analytics when three rulebooks are all live](https://www.zaherkarp.com/blog/stars-three-live-rulebooks/)
-- [My check agreed with me](https://www.zaherkarp.com/blog/my-check-agreed-with-me/)
 <!-- writing:end -->
 
 Full archive at [zaherkarp.com/blog](https://www.zaherkarp.com/blog/).
