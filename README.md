@@ -63,11 +63,11 @@ I started as a news writer and book editor, moved into healthcare research at UW
 Long-form essays on healthcare data engineering, Stars methodology, and measurement. A few recent ones:
 
 <!-- writing:start -->
+- [I called it a null result. The Bayes factor says two to one.](https://www.zaherkarp.com/blog/null-result-two-to-one/)
 - [My tags know the topic. They cannot see the argument.](https://www.zaherkarp.com/blog/tags-know-the-topic-not-the-argument/)
 - [Three Datomic patterns for Medicare Stars data](https://www.zaherkarp.com/blog/datomic-patterns-medicare-stars/)
 - [The watermark only moves after the save](https://www.zaherkarp.com/blog/watermark-only-moves-after-the-save/)
 - [Operational measures were the ballast in Star Ratings. CMS just removed them.](https://www.zaherkarp.com/blog/stars-final-rule-operational-ballast/)
-- [Running Stars analytics when three rulebooks are all live](https://www.zaherkarp.com/blog/stars-three-live-rulebooks/)
 <!-- writing:end -->
 
 Full archive at [zaherkarp.com/blog](https://www.zaherkarp.com/blog/).
@@ -87,7 +87,7 @@ Peer-reviewed work on accountable care (Medicare Shared Savings), clinic design 
 
 <!-- stack:start -->
 **Engineering & data**  
-![SQL](https://img.shields.io/badge/SQL-2F4F63?style=flat-square) ![Python](https://img.shields.io/badge/Python-2F4F63?style=flat-square&logo=python&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-2F4F63?style=flat-square) ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-2F4F63?style=flat-square&logo=rubyonrails&logoColor=white) ![Clojure](https://img.shields.io/badge/Clojure-2F4F63?style=flat-square&logo=clojure&logoColor=white) ![Perl](https://img.shields.io/badge/Perl-2F4F63?style=flat-square&logo=perl&logoColor=white) ![SAS](https://img.shields.io/badge/SAS-2F4F63?style=flat-square) ![Stata](https://img.shields.io/badge/Stata-2F4F63?style=flat-square) ![R](https://img.shields.io/badge/R-2F4F63?style=flat-square&logo=r&logoColor=white) ![git](https://img.shields.io/badge/git-2F4F63?style=flat-square&logo=git&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2F4F63?style=flat-square) ![Python](https://img.shields.io/badge/Python-2F4F63?style=flat-square&logo=python&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-2F4F63?style=flat-square) ![DuckDB](https://img.shields.io/badge/DuckDB-2F4F63?style=flat-square) ![Parquet](https://img.shields.io/badge/Parquet-2F4F63?style=flat-square) ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-2F4F63?style=flat-square&logo=rubyonrails&logoColor=white) ![Clojure](https://img.shields.io/badge/Clojure-2F4F63?style=flat-square&logo=clojure&logoColor=white) ![Perl](https://img.shields.io/badge/Perl-2F4F63?style=flat-square&logo=perl&logoColor=white) ![SAS](https://img.shields.io/badge/SAS-2F4F63?style=flat-square) ![Stata](https://img.shields.io/badge/Stata-2F4F63?style=flat-square) ![R](https://img.shields.io/badge/R-2F4F63?style=flat-square&logo=r&logoColor=white) ![git](https://img.shields.io/badge/git-2F4F63?style=flat-square&logo=git&logoColor=white)
 
 **Cloud & BI**  
 ![AWS](https://img.shields.io/badge/AWS-3B3B3B?style=flat-square) ![Azure](https://img.shields.io/badge/Azure-3B3B3B?style=flat-square) ![Databricks](https://img.shields.io/badge/Databricks-3B3B3B?style=flat-square&logo=databricks&logoColor=white) ![Okta](https://img.shields.io/badge/Okta-3B3B3B?style=flat-square&logo=okta&logoColor=white) ![Sisense](https://img.shields.io/badge/Sisense-3B3B3B?style=flat-square) ![Periscope](https://img.shields.io/badge/Periscope-3B3B3B?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-3B3B3B?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-3B3B3B?style=flat-square&logo=grafana&logoColor=white) ![Datadog](https://img.shields.io/badge/Datadog-3B3B3B?style=flat-square&logo=datadog&logoColor=white)
