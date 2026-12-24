@@ -1,0 +1,8 @@
+# Deps for scripts/build_readme.py (the profile README generator), as loose
+# ranges: this is the file to edit. scripts/requirements.txt is compiled from
+# it, with exact versions and hashes, and is what CI installs:
+#   uv pip compile --universal --python-version 3.12 --generate-hashes \
+#       scripts/requirements.in -o scripts/requirements.txt
+# Same libraries the site uses to read these same sources of truth.
+pyyaml>=6.0
+python-frontmatter>=1.1.0

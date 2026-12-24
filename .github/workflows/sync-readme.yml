@@ -43,7 +43,13 @@ jobs:
           python-version: "3.12"
 
       - name: Install deps
-        run: pip install -r scripts/requirements.txt
+        # Exact versions with hashes. This job can write to this repo and
+        # holds a token that reads the private site, and with open-ended
+        # `>=` ranges it ran whatever release PyPI served that morning.
+        # --require-hashes makes pip refuse any file whose hash is not listed,
+        # and any package that is not listed at all. To upgrade, recompile
+        # with the command at the top of scripts/requirements.in.
+        run: pip install --require-hashes -r scripts/requirements.txt
 
       - name: Preflight - site read token present
         env:
