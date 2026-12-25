@@ -22,7 +22,8 @@ of truth was the cause.
 | `build_readme.py` | Reads the site's sources and regenerates the five marked blocks in `README.md`. Idempotent: the same inputs produce byte-identical output. |
 | `lint_markers.py` | Fails if the five `<!-- name:start -->` / `<!-- name:end -->` marker pairs go missing, crossed, or unterminated, so a stray edit can't corrupt a block or make the generator silently no-op. |
 | `check_badges.py` | Renders every badge and fails if a requested icon does not draw or a link is gone. Stdlib only. See Troubleshooting. |
-| `requirements.txt` | `pyyaml` + `python-frontmatter`, the only dependencies. |
+| `requirements.in` | `pyyaml` + `python-frontmatter`, the only dependencies, as loose ranges. Edit this one. |
+| `requirements.txt` | Compiled from `requirements.in` with exact versions and hashes; the command is at the top of that file. CI installs this. |
 
 ## What feeds what
 
